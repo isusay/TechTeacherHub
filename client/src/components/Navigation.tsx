@@ -40,6 +40,7 @@ export default function Navigation() {
     { id: 'expertise', label: 'Expertise' },
     { id: 'about', label: 'About' },
     { id: 'skills', label: 'Skills' },
+    { id: 'teaching', label: 'Teaching' },
     { id: 'projects', label: 'Projects' },
     { id: 'contact', label: 'Contact' },
   ];

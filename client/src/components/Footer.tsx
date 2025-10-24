@@ -24,7 +24,7 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Quick Links</h4>
             <nav className="space-y-2">
-              {['expertise', 'about', 'skills', 'projects', 'contact'].map((section) => (
+              {['expertise', 'about', 'skills', 'teaching', 'projects', 'contact'].map((section) => (
                 <button
                   key={section}
                   onClick={() => scrollToSection(section)}
