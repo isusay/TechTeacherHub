@@ -49,7 +49,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 border-t text-center text-sm text-muted-foreground">
-          <p>© {currentYear} Electronics Expert. All rights reserved.</p>
+          <p>© {currentYear} isusay.my.id. All rights reserved.</p>
         </div>
       </div>
     </footer>

@@ -28,9 +28,9 @@ export default function ProjectsSection() {
     },
     {
       image: microcontroller,
-      title: "Real-Time Data Logger",
-      description: "High-speed data acquisition system for industrial applications. Features SD card storage, LCD display, and USB connectivity.",
-      technologies: ["STM32", "C++", "SPI", "ADC"]
+      title: "Smart Farming Solution",
+      description: "Comprehensive agricultural automation system with soil monitoring, automated irrigation, and climate control. Features remote monitoring and data analytics for optimal crop management.",
+      technologies: ["ESP32", "Soil Sensors", "Automated Irrigation", "Cloud Analytics"]
     },
     {
       image: autonomousRobot,

@@ -59,7 +59,7 @@ export default function Navigation() {
             data-testid="button-logo"
           >
             <span className="text-primary">&lt;</span>
-            Electronics
+            isusay.my.id
             <span className="text-primary">/&gt;</span>
           </button>
 

@@ -26,10 +26,10 @@ export default function ContactSection() {
   };
 
   const socialLinks = [
-    { icon: Mail, label: "Email", href: "mailto:contact@example.com", color: "text-red-500" },
-    { icon: Linkedin, label: "LinkedIn", href: "https://linkedin.com", color: "text-blue-600" },
-    { icon: Github, label: "GitHub", href: "https://github.com", color: "text-gray-700 dark:text-gray-300" },
-    { icon: Youtube, label: "YouTube", href: "https://youtube.com", color: "text-red-600" }
+    { icon: Mail, label: "Email", href: "mailto:isusay@gmail.com", color: "text-red-500" },
+    { icon: Linkedin, label: "LinkedIn", href: "https://id.linkedin.com/in/isus-sudarno-s-t-m-eng-88343822", color: "text-blue-600" },
+    { icon: Github, label: "GitHub", href: "https://github.com/isusay", color: "text-gray-700 dark:text-gray-300" },
+    { icon: Youtube, label: "YouTube", href: "https://youtube.com/@isusay", color: "text-red-600" }
   ];
 
   return (
